@@ -1,0 +1,30 @@
+{
+  "name": "discord-bot-showcase",
+  "version": "1.0.0",
+  "description": "Production-ready Discord bot showcase: slash commands, interactive ticket system, MongoDB persistence and a lightweight anti-raid module.",
+  "main": "index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "discord",
+    "discord.js",
+    "discord-bot",
+    "mongoose",
+    "mongodb",
+    "tickets",
+    "automod",
+    "anti-raid"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.16.0",
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.6.0"
+  }
+}
