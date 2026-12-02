@@ -13,7 +13,7 @@
  *   3. Expose tiny async helpers so command handlers stay free of query code.
  *
  * Adding a new collection is a two-line change: describe a Schema below and
- * export its model. Handlers import the helper, not Mongoose itself.
+ * export its model. Handlers import the helper, not Mongoose itself .
  * ---------------------------------------------------------------------------
  */
 
